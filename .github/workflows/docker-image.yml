@@ -27,7 +27,7 @@ jobs:
         run: docker login -u prabhupad26 -p ${{ secrets.DOCKER_HUB_TOKEN }}
       
       - name: Build Docker image
-        run: docker build -t prabhupad26/db-demo-springboot:latest .
+        run: docker build -t prabhupad26/db-demo-springboot:v1 .
 
       - name: Push Docker image
-        run: docker push prabhupad26/db-demo-springboot:latest
+        run: docker push prabhupad26/db-demo-springboot:v1
